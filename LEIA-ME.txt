@@ -1,0 +1,1 @@
+Abra index.html no navegador. Edite memorias.js no Bloco de Notas. Coloque as fotos na pasta fotos. Mantenha todos os arquivos juntos.

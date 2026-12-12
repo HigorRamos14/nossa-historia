@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1.0"
+        >
+
+        <title>Nós Dois — Uma aventura sem fim</title>
+
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+
+        <!-- Interface principal -->
+        <main>
+
+            <header>
+                <h1>Nós Dois</h1>
+
+                <p>
+                    Uma aventura sem fim · 12.12.2026
+                </p>
+            </header>
+
+            <!-- Cenário do jogo -->
+            <canvas
+                id="game"
+                width="480"
+                height="320"
+                aria-label="Jardim das memórias"
+            ></canvas>
+
+            <!-- Instruções e progresso -->
+            <p id="hint">
+                Explore o jardim e encontre as lembranças.
+            </p>
+
+            <!-- Controles -->
+            <div id="controls">
+
+                <button data-dir="left">←</button>
+                <button data-dir="up">↑</button>
+                <button data-dir="down">↓</button>
+                <button data-dir="right">→</button>
+
+                <button id="interact">
+                    Interagir
+                </button>
+
+                <button id="sound">
+                    ♫ Música: off
+                </button>
+
+            </div>
+
+            <small>
+                WASD ou setas para andar · E para interagir
+            </small>
+
+        </main>
+
+        <!-- Janela de apresentação e lembranças -->
+        <div id="overlay">
+
+            <article>
+
+                <h2 id="heading">
+                    Uma aventura para você
+                </h2>
+
+                <img
+                    id="photo"
+                    alt="Fotografia da lembrança"
+                    hidden
+                >
+
+                <p id="message">
+                    Um pequeno passeio pela nossa história.
+                    Feliz primeiro aniversário de casamento!
+                </p>
+
+                <button id="close">
+                    Começar
+                </button>
+
+            </article>
+
+        </div>
+
+        <!-- Scripts -->
+        <script src="memorias.js"></script>
+        <script src="game.js"></script>
+        <script src="cenario.js"></script>
+        <script src="personagens.js"></script>
+
+    </body>
+</html>
+
